@@ -1,4 +1,4 @@
-# Built 2026-12-28 22:31 UTC
+# Built 2026-12-29 07:14 UTC
 # Includes Spamhaus DROP (2026-12-27T13:26:44+00:00) (c) 2026 The Spamhaus Project SLU
 38.33.137.165
 45.156.128.0/22
